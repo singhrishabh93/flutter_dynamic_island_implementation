@@ -1,0 +1,1 @@
+ /Users/rishabhsingh/Desktop/projects/flutter_dynamic_island_implementation/.dart_tool/flutter_build/7f83b60e0e30f0168d9d37953f0afbf4/native_assets.yaml: 
